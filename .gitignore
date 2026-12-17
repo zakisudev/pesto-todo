@@ -18,4 +18,3 @@ dist/
 # Dependencies
 package-lock.json
 yarn.lock
-config.bat
